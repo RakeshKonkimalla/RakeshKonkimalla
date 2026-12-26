@@ -12,8 +12,8 @@ A floating Kotlin assistant that sees your Android screen and answers out loud i
 ♞ **[Grandmaster Lens](https://github.com/RakeshKonkimalla/Grandmaster-Lens)** · *the post-game blunder debrief*  
 Stockfish runs right in your browser with WebAssembly. Revisit the position where it all went sideways; no remote engine needed.
 
-📚 **[RAG Learning Assistant](https://github.com/RakeshKonkimalla/Rag-LLM-Project)** · *Ctrl+F, but you forgot the exact words*  
-Ask a question in plain English. FAISS finds the relevant passages in your own course notes instead of making you guess the keyword.
+📚 **[Notant](https://notant.onrender.com)** · *which reading did that come from?*  
+Pick a subject, check the PDFs or text files you want to study, and ask a question. Each answer card links back to a passage so you can check it for yourself. Your note shelf stays in your browser; only the question and matching excerpts with source details go to Groq. [Browse the source](https://github.com/RakeshKonkimalla/Notant).
 
 🌾 **[Agri Direct](https://github.com/RakeshKonkimalla/Agri_Direct)** · *from “what’s growing?” to “who’s buying?”*  
 A React + TypeScript marketplace prototype: growers list crops, buyers find a match, and both can track the order.
